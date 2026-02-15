@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tigre da Sorte</title>
+  <style>
+    body {
+      background: linear-gradient(45deg, red, black);
+      color: gold;
+      text-align: center;
+      font-family: Arial;
+    }
+    button {
+      background: gold;
+      color: black;
+      padding: 15px;
+      font-size: 20px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>🐯 Tigre da Sorte 🐯</h1>
+  <p>Clique e tente a sorte!</p>
+  <button onclick="jogar()">GIRAR</button>
+
+  <script>
+    function jogar() {
+      let premio = Math.random();
+      if (premio > 0.7) {
+        alert("🎉 Você ganhou!");
+      } else {
+        alert("😢 Tente novamente!");
+      }
+    }
+  </script>
+</body>
+</html>
